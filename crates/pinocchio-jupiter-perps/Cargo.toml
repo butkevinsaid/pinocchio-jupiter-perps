@@ -1,0 +1,9 @@
+[package]
+name = "pinocchio-jupiter-perps"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Zero-dependency, no_std Pinocchio zero-copy account parsers and raw CPI builders for Jupiter Perpetuals (PERPHjGBqRHArX4DySjwM6UJHiR3sWAatqfdBS2qQJu)"
+
+[dependencies]
+pinocchio = "0.9.3"

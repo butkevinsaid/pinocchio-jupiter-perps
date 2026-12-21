@@ -1,0 +1,19 @@
+[package]
+name = "perps-guard"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-allocation no_std Pinocchio PDA vault enforcing hard on-chain risk limits for autonomous agents trading on Jupiter Perpetuals"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+pinocchio = "0.9.3"
+pinocchio-jupiter-perps = { path = "../../crates/pinocchio-jupiter-perps" }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

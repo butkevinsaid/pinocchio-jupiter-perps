@@ -1,0 +1,17 @@
+[package]
+name = "perps-benchmarks"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+pinocchio-jupiter-perps = { path = "../crates/pinocchio-jupiter-perps" }
+perps-cpi-anchor = { path = "../programs/perps-cpi-anchor", features = ["no-entrypoint"] }
+anchor-lang = "0.31.1"
+mollusk-svm = "0.4.2"
+mollusk-svm-bencher = "0.4.2"
+solana-sdk = "2.3"
+serde_json = "1.0"
+
+[[bench]]
+name = "compute_units"
+harness = false

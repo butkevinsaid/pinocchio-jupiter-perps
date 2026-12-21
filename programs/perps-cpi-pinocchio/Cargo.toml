@@ -1,0 +1,18 @@
+[package]
+name = "perps-cpi-pinocchio"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+pinocchio = "0.9.3"
+pinocchio-jupiter-perps = { path = "../../crates/pinocchio-jupiter-perps" }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
